@@ -7,5 +7,5 @@ on:
       - main
 
 jobs:
-  autotests:
+  autotests1:
     uses: practicum-go-resources/workflows/.github/workflows/statictest.yaml@v1
